@@ -86,3 +86,22 @@ export async function updateMemberAction(id: number, formData: FormData) {
     return { error: err?.message || 'Failed to update member.' };
   }
 }
+
+export async function deleteMemberAction(id: number) {
+  if (!id) {
+    return { error: 'Invalid member ID.' };
+  }
+
+  try {
+    await db.member.delete({
+      where: { id },
+    });
+
+    revalidatePath('/admin/members');
+    revalidatePath('/members');
+    return { success: true };
+  } catch (err: any) {
+    console.error('Delete Member Error:', err);
+    return { error: err?.message || 'Failed to delete member.' };
+  }
+}

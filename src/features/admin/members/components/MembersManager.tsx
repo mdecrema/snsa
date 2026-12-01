@@ -1,8 +1,19 @@
 'use client';
 
 import { useState } from 'react';
-import { Building2, PlusCircle, Pencil, Search, MapPin, ExternalLink, Calendar } from 'lucide-react';
+import {
+  Building2,
+  PlusCircle,
+  Pencil,
+  Trash2,
+  Loader2,
+  Search,
+  MapPin,
+  ExternalLink,
+  Calendar,
+} from 'lucide-react';
 import MemberForm, { CategoryOption, MemberData } from './MemberForm';
+import { deleteMemberAction } from '../actions/memberActions';
 
 export interface MemberRecord extends MemberData {
   id: number;
@@ -20,10 +31,26 @@ export default function MembersManager({
   const [activeTab, setActiveTab] = useState<'all' | 'create' | 'edit'>('all');
   const [selectedMember, setSelectedMember] = useState<MemberRecord | null>(null);
   const [searchTerm, setSearchTerm] = useState('');
+  const [deletingId, setDeletingId] = useState<number | null>(null);
 
   const handleEditMember = (member: MemberRecord) => {
     setSelectedMember(member);
     setActiveTab('edit');
+  };
+
+  const handleDeleteMember = async (member: MemberRecord) => {
+    const confirmed = window.confirm(
+      `Are you sure you want to delete "${member.name}"? This action cannot be undone.`
+    );
+    if (!confirmed) return;
+
+    setDeletingId(member.id);
+    const result = await deleteMemberAction(member.id);
+    setDeletingId(null);
+
+    if (result?.error) {
+      alert(result.error);
+    }
   };
 
   const handleFormSuccess = () => {
@@ -89,11 +116,16 @@ export default function MembersManager({
                 <h1 className="text-xl font-bold text-gray-900">
                   Members Directory ({initialMembers.length})
                 </h1>
-                <p className="text-xs text-gray-500">Manage directory records, categories, and visibility.</p>
+                <p className="text-xs text-gray-500">
+                  Manage directory records, categories, and visibility.
+                </p>
               </div>
 
               <div className="relative w-64">
-                <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" size={16} />
+                <Search
+                  className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"
+                  size={16}
+                />
                 <input
                   type="text"
                   placeholder="Search name, location, or category..."
@@ -165,13 +197,29 @@ export default function MembersManager({
                           </span>
                         </td>
                         <td className="py-3.5 px-2 text-right">
-                          <button
-                            onClick={() => handleEditMember(m)}
-                            className="p-2 text-gray-500 hover:text-[#445238] hover:bg-gray-100 rounded-lg transition-colors"
-                            title="Edit Member"
-                          >
-                            <Pencil size={16} />
-                          </button>
+                          <div className="inline-flex items-center justify-end gap-1">
+                            <button
+                              onClick={() => handleEditMember(m)}
+                              disabled={deletingId === m.id}
+                              className="p-2 text-gray-500 hover:text-[#445238] hover:bg-gray-100 rounded-lg transition-colors disabled:opacity-40 cursor-pointer"
+                              title="Edit Member"
+                            >
+                              <Pencil size={16} />
+                            </button>
+
+                            <button
+                              onClick={() => handleDeleteMember(m)}
+                              disabled={deletingId === m.id}
+                              className="p-2 text-gray-500 hover:text-red-600 hover:bg-red-50 rounded-lg transition-colors disabled:opacity-50 cursor-pointer"
+                              title="Delete Member"
+                            >
+                              {deletingId === m.id ? (
+                                <Loader2 size={16} className="animate-spin text-red-600" />
+                              ) : (
+                                <Trash2 size={16} />
+                              )}
+                            </button>
+                          </div>
                         </td>
                       </tr>
                     ))}
