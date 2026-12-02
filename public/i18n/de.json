@@ -1,0 +1,506 @@
+{
+    "common": {
+        "login": "Anmelden",
+        "logout": "Abmelden",
+        "dashboard": "Dashboard",
+        "welcome": "Willkommen"
+    },
+    "home": {
+        "jumbotron": {
+            "jumbo1": {
+                "title": "Unterstützung der nächsten Generation von Hautpflegemarken"
+            },
+            "jumbo2": {
+                "title": "Akkreditierungsstandards für Naturkosmetik 2026"
+            },
+            "jumbo3": {
+                "title": "Die Naturkosmetik-Community zusammenbringen"
+            },
+            "buttonText": "Mehr erfahren"
+        },
+        "community_cards": {
+            "card1": {
+                "title": "Präsentieren & Vernetzen",
+                "description": "Treten Sie der SNSA bei, um Ihr Unternehmen zu präsentieren, Ihr Fachwissen zu teilen und sich mit den Menschen zu vernetzen, die die Naturkosmetikbranche prägen. Treffen Sie erfahrene Formulierer, Marketingspezialisten, Wissenschaftler, Influencer und andere Branchenexperten. Nutzen Sie zudem die Möglichkeit, das SNSA-Qualitätszeichen zu erwerben, um offiziell von unserem Fachkomitee anerkannt zu werden.",
+                "buttonText": "Mehr erfahren"
+            },
+            "card2": {
+                "title": "Ihre Praxis weiterentwickeln",
+                "description": "Ob Sie ein Kosmetikstudio führen, als Kosmetikerin, Hautpflegespezialist oder im Bereich der ästhetischen Medizin tätig sind – die SNSA bietet Ihnen Zugang zu einem wertvollen Netzwerk. Entdecken Sie die neuesten Trends und Marken in der Naturkosmetik, nehmen Sie an speziellen Schulungen und Fachveranstaltungen teil und stärken Sie Ihre berufliche Sichtbarkeit in einer wachsenden Branche.",
+                "buttonText": "Mehr erfahren"
+            },
+            "card3": {
+                "title": "Ihre Hautpflege stärken",
+                "description": "Begeistern Sie sich für Hautpflege und achten Sie bewusst auf Ihre Gesundheit? Treten Sie der SNSA bei, um über die neuesten Naturkosmetikprodukte, aufkommende Trends, wissenschaftliche Erkenntnisse und Innovationen informiert zu bleiben. Bleiben Sie auf dem Laufenden und entwickeln Sie ein noch stärkeres Bewusstsein für die Produkte, die Sie täglich verwenden.",
+                "buttonText": "Mehr erfahren"
+            }
+        },
+        "cards": {
+            "card1": {
+                "title": "SNSA-Qualitätszeichen",
+                "description": "Das SNSA-Qualitätszeichen zeichnet Marken und Produkte aus, die definierte Standards für Qualität und verantwortungsvolle Naturkosmetik erfüllen, und hilft Verbrauchern dabei, Unternehmen zu erkennen, die sich Exzellenz, wissenschaftlicher Integrität und Transparenz verpflichten.",
+                "buttonText": "Qualitätszeichen entdecken"
+            },
+            "card2": {
+                "title": "Wissenschaft & Naturkosmetik",
+                "description": "Durch ihr Wissenschaftliches Komitee fördert die SNSA fundierte Bewertungen, den Wissensaustausch sowie einen verantwortungsvollen Umgang mit Inhaltsstoffen, Formulierungen, Nachhaltigkeit und kosmetischer Kommunikation.",
+                "buttonText": "Unser wissenschaftlicher Ansatz"
+            }
+        },
+        "quickLinks": {
+            "title": "Mehr entdecken",
+            "research": "Forschung & Entwicklung",
+            "guidelines": "Richtlinien & Standards",
+            "dermatology": "Dermatologische Referenzen",
+            "news": "Neuigkeiten & Medien",
+            "events": "Veranstaltungen"
+        },
+        "membershipBanner": {
+            "title": "SNSA beitreten",
+            "buttonText": "Mehr erfahren"
+        },
+        "featuredEventsSection": {
+            "title": "Kommende Veranstaltungen",
+            "subtitle": "Treffen Sie die Menschen, Ideen und Fachkompetenzen, die die Naturkosmetikbranche gestalten.",
+            "viewAll": "Alle Veranstaltungen ansehen",
+            "readMore": "Details ansehen",
+            "noEvents": "Derzeit sind keine hervorgehobenen Veranstaltungen verfügbar."
+        },
+        "pillarsGridSection": {
+            "card1": {
+                "title": "Unsere Mission",
+                "description": "Eine unabhängige Plattform für Naturkosmetik zu schaffen, auf der sich wissenschaftliche Erkenntnisse, verantwortungsvolle Geschäftspraktiken und Branchenkooperationen gemeinsam entwickeln können."
+            },
+            "card2": {
+                "title": "Qualität",
+                "description": "Wir fördern höhere Standards in der Naturkosmetik durch transparente Kriterien, unabhängige Bewertungen und kontinuierliche Weiterentwicklung."
+            },
+            "card3": {
+                "title": "Forschung",
+                "description": "Wir fördern den Dialog zwischen Wissenschaft und Industrie und übersetzen Forschungsergebnisse sowie technisches Fachwissen in praxisnahe Lösungen für Hautpflegemarken und Fachleute."
+            },
+            "buttonText": "Mitglied werden"
+        }
+    },
+    "cta": {
+        "title": "Sind Sie ein Labor, eine Marke oder ein Fachspezialist im Bereich Hautpflege?",
+        "subtitle": "Schliessen Sie sich dem führenden Schweizer Verband an. Erhalten Sie das Zertifizierungsabzeichen.",
+        "button": "MITGLIEDSCHAFT BEANTRAGEN"
+    },
+    "qualityMark": {
+        "pageHeader": {
+            "title": "",
+            "subtitle": "string",
+            "description": "string"
+        },
+        "label": {
+            "title": "Das Siegel",
+            "subtitle": "Zertifizierungsstandard",
+            "description": "Alles ist transparent: Die Personen hinter der Bewertung sind öffentlich benannt, und der Verband ist eine offene Organisation, die sich verpflichtet, ihre Ergebnisse und Bewertungen zu teilen. Das Qualitätszeichen wird auf der Grundlage spezifischer Anforderungen vergeben, die mit einem pragmatischen Ansatz festgelegt wurden, um die tatsächlichen Auswirkungen des Produkts auf die Umwelt und das Wohlbefinden zu bewerten.",
+            "card": {
+                "title": "Transparent & Unabhängig",
+                "description": "Das Bewertungsprotokoll ist vollständig öffentlich und transparent. Die Mitglieder des Wissenschaftlichen Komitees, die für die Bewertung verantwortlich sind, sind ebenfalls öffentlich benannt und werden vom Verband aufgrund ihrer Fachkompetenz in verschiedensten Bereichen sorgfältig ausgewählt."
+            }
+        },
+        "assessmentSection": {
+            "title": "Eine umfassende Bewertung",
+            "subtitle": "Was wir prüfen",
+            "criterias": {
+                "criteria1": {
+                    "title": "Inhaltsstoffe & Formulierung",
+                    "description": "Natürliche Inhaltsstoffe und Inhaltsstoffe natürlichen Ursprungs, Formulierungsentscheidungen und Gesamtzusammensetzung."
+                },
+                "criteria2": {
+                    "title": "Herkunft & Verarbeitung",
+                    "description": "Rückverfolgbarkeit, Beschaffung, Anbau, Ernte und Verarbeitung der wichtigsten Rohstoffe."
+                },
+                "criteria3": {
+                    "title": "Ethik & Nachhaltigkeit",
+                    "description": "Umweltauswirkungen, Biodiversität, verantwortungsvolle Beschaffung und Tierwohl."
+                },
+                "criteria4": {
+                    "title": "Verpackung",
+                    "description": "Materialwahl, Recyclingfähigkeit, Ressourceneinsatz und Vermeidung unnötiger Umverpackungen."
+                },
+                "criteria5": {
+                    "title": "Transparenz & Werbeaussagen",
+                    "description": "Richtigkeit und Transparenz der Produktkommunikation, Umweltaussagen und Marketingmassnahmen."
+                }
+            }
+        },
+        "levelsOfRecognition": {
+            "title": "Drei Anerkennungsstufen",
+            "subtitle": "Interaktiver Leitfaden",
+            "levelCards": {
+                "basic": {
+                    "code": "STUFE 01",
+                    "title": "Basic",
+                    "subtitle": "Grundlegende Naturkosmetik-Zertifizierung",
+                    "desc": "Gewährleistet die Einhaltung grundlegender Kriterien für natürliche Formulierungen, ein solides Mass an Rückverfolgbarkeit der Inhaltsstoffe und Klarheit in der Kommunikation.",
+                    "features": {
+                        "feat1": "Prüfung der Hauptinhaltsstoffe",
+                        "feat2": "Konforme Verpackung",
+                        "feat3": "Grundlegende Dokumentenprüfung",
+                        "feat4": ""
+                    },
+                    "badgeText": "Basiskonformität"
+                },
+                "advanced": {
+                    "code": "STUFE 02",
+                    "title": "Advanced",
+                    "subtitle": "Erweiterte nachhaltige Qualität",
+                    "desc": "Belegt einen höheren Standard für eine nachhaltige Lieferkette, eine sorgfältige Materialwahl bei der Verpackung sowie einen hohen Anteil an biologischen Inhaltsstoffen.",
+                    "features": {
+                        "feat1": "Erweiterte Anforderungen",
+                        "feat2": "Sorgfältige Materialauswahl",
+                        "feat3": "Biologische Inhaltsstoffe",
+                        "feat4": "Hervorragende Kundenkommunikation"
+                    },
+                    "badgeText": "Erweiterter Standard"
+                },
+                "excellence": {
+                    "code": "STUFE 03",
+                    "title": "Excellence",
+                    "subtitle": "Der Goldstandard der Naturkosmetik",
+                    "desc": "Höchste Auszeichnung, die alle vom Komitee geprüften Bereiche umfasst und für intensive Produktentwicklungsforschung sowie eine zukunftsweisende Vision in diesem Sektor steht.",
+                    "features": {
+                        "feat1": "Biologische Inhaltsstoffe",
+                        "feat2": "Strenge Rückverfolgbarkeit",
+                        "feat3": "Sorgfältige Rohstoffauswahl",
+                        "feat4": "Wissenschaftliche Begründung der Eigenschaften"
+                    },
+                    "badgeText": "Höchste Exzellenz"
+                }
+            }
+        },
+        "howItWorks": {
+            "title": "So funktioniert es",
+            "subtitle": "Ablauf",
+            "description": "Ein strenger, mehrstufiger Bewertungsprozess, der vollständige Konformität und Transparenz gewährleistet.",
+            "boxes": {
+                "box1": {
+                    "title": "Antragstellung",
+                    "description": "Einreichung von Produktdetails, Inhaltsstoffdeklarationen und Unternehmensunterlagen."
+                },
+                "box2": {
+                    "title": "Dokumentenprüfung",
+                    "description": "Erste Vorprüfung zur Überprüfung von Vollständigkeit, Konformität und Grundvoraussetzungen."
+                },
+                "box3": {
+                    "title": "Wissenschaftliche Bewertung",
+                    "description": "Eingehende technische Analyse durch qualifizierte Mitglieder des Wissenschaftlichen Komitees."
+                },
+                "box4": {
+                    "title": "Technischer Bericht",
+                    "description": "Zusammenstellung detaillierter Ergebnisse, Konformitätskennzahlen und des Bewertungsergebnisses."
+                },
+                "box5": {
+                    "title": "Entscheidung über das Qualitätszeichen",
+                    "description": "Formelle Bewertung und Verleihung der entsprechenden Anerkennungsstufe des Qualitätszeichens."
+                },
+                "box6": {
+                    "title": "Jährliche Überprüfung",
+                    "description": "Laufende Überwachung und regelmässige Kontrollen zur Sicherstellung der dauerhaften Einhaltung der Standards."
+                }
+            }
+        },
+        "ctaBanner": {
+            "title": "string",
+            "subtitle": "string",
+            "buttonText": "string"
+        }
+    },
+    "startUpIncubator": {
+        "pageHeader": {
+            "title": "Unterstützung der nächsten Generation von Hautpflegemarken",
+            "subtitle": "",
+            "description": "Der Aufbau einer Hautpflegemarke erfordert mehr als nur eine gute Formulierung. Regulatorische Anforderungen, Positionierung, Kommunikation, Vertrieb und der Zugang zum richtigen beruflichen Netzwerk entscheiden darüber, ob aus einer Idee ein nachhaltiges Unternehmen wird. Wir glauben fest an einen neuen Ansatz, der auf der Zusammenarbeit zwischen Unternehmen basiert. Die heutigen Herausforderungen, das erforderliche multidisziplinäre Wissen und die wachsende Bedeutung der Internationalisierung machen Synergien zwischen Unternehmen derselben Branche äusserst wertvoll."
+        },
+        "ourCustomServices": "Unsere massgeschneiderten Dienstleistungen",
+        "boxes": {
+            "box1": {
+                "title": "Beratung & Begleitung",
+                "description": "Strategische Unterstützung während der gesamten Entwicklung Ihres Hautpflegeunternehmens."
+            },
+            "box2": {
+                "title": "Schulungen",
+                "description": "Workshops und Weiterbildungsangebote zu zentralen Bereichen der Kosmetikbranche."
+            },
+            "box3": {
+                "title": "Networking & Partnerschaften",
+                "description": "Kontakte zu Marken, Laboren, Fachleuten, Einzelhändlern und Branchenpartnern."
+            },
+            "box4": {
+                "title": "Informationen & Chancen",
+                "description": "Zugang zu relevanten Brancheninformationen, Initiativen und Geschäftsmöglichkeiten."
+            },
+            "box5": {
+                "title": "Interessenvertretung",
+                "description": "Eine gemeinsame Stimme zur Unterstützung der Interessen und Entwicklung verantwortungsvoller Hautpflegeunternehmen."
+            },
+            "box6": {
+                "title": "Dienstleistungen & Vereinbarungen",
+                "description": "Zugang zu ausgewählten Dienstleistungen, Kooperationen und Vereinbarungen für SNSA-Mitglieder."
+            }
+        },
+        "ctaBanner": {
+            "title": "Haben Sie eine Hautpflege-Idee, die bereit ist zu wachsen?",
+            "subtitle": "Erzählen Sie uns von Ihrem Projekt und entdecken Sie, wie das SNSA-Netzwerk dessen Entwicklung unterstützen kann.",
+            "buttonText": "Kontaktieren Sie uns"
+        }
+    },
+    "events": {
+        "title1": "Wie wir arbeiten & lernen",
+        "cards": {
+            "card1": {
+                "title": "Workshops",
+                "subtitle": "",
+                "description": "Praxisorientierte Sitzungen, um spezifische Themen eingehend zu beleuchten – von natürlichen Inhaltsstoffen und Formulierungen bis hin zu wissenschaftlicher Innovation, Nachhaltigkeit, Regulierung und neuen Technologien. Unsere Workshops verbinden Fachwissen mit praktischen Einblicken und fördern die aktive Teilnahme."
+            },
+            "card2": {
+                "title": "Kurse & Schulungen",
+                "subtitle": "",
+                "description": "Weiterbildungsprogramme zur Stärkung von Wissen und fachlicher Kompetenz im gesamten Naturkosmetiksektor. Die Kurse decken wissenschaftliche, technische, regulatorische, unternehmerische und nachhaltigkeitsbezogene Themen ab und helfen Fachleuten, in einer sich rasch entwickelnden Branche auf dem neuesten Stand zu bleiben."
+            },
+            "card3": {
+                "title": "Konferenzen",
+                "subtitle": "",
+                "description": "Hochkarätige Veranstaltungen, die führende Experten, Forschende, Unternehmen und Fachleute zusammenbringen, um die neuesten Entwicklungen in der Naturkosmetik zu diskutieren. Konferenzen bieten eine Plattform für den Austausch von Forschungsergebnissen, die Erkundung neuer Trends und den Dialog zwischen Wissenschaft und Industrie."
+            },
+            "card4": {
+                "title": "Vorträge & Expertensitzungen",
+                "subtitle": "",
+                "description": "Fokussierte Gespräche mit Wissenschaftlern, Formulierern, Branchenführern und anderen Spezialisten. Diese Sitzungen bieten verständliche Einblicke in zentrale Themen und die Möglichkeit, Fragen zu stellen, Annahmen zu hinterfragen und neue Perspektiven zu entdecken."
+            },
+            "card5": {
+                "title": "Roundtables & Branchenforen",
+                "subtitle": "",
+                "description": "Diskussionen in kleinen Gruppen, die unterschiedliche Stimmen aus der gesamten Branche zusammenbringen. Roundtables fördern den offenen Dialog über gemeinsame Herausforderungen, Chancen, Standards, Innovationen und die verantwortungsvolle Entwicklung der Naturkosmetik."
+            },
+            "card6": {
+                "title": "Networking & Community-Events",
+                "subtitle": "",
+                "description": "Informelle und fachliche Treffen, die Mitgliedern Raum bieten, sich zu vernetzen, Ideen auszutauschen, potenzielle Kooperationen zu entdecken und langfristige Beziehungen innerhalb der SNSA-Community aufzubauen."
+            }
+        },
+        "title2": "Lernen. Vernetzen. Die Zukunft gestalten",
+        "text2": "Ob Sie Ihr Fachwissen vertiefen, neue wissenschaftliche Perspektiven entdecken, potenzielle Partner kennenlernen oder zur Weiterentwicklung der Naturkosmetik beitragen möchten – SNSA-Veranstaltungen bieten Raum für den Austausch mit einer Community, die sich der Förderung der Branche verschrieben hat.",
+        "title3": "Kommende Veranstaltungen entdecken & mitreden",
+        "no_event_found": "Keine Veranstaltung gefunden."
+    },
+    "members": {
+        "pageHeader": {
+            "title": "SNSA-Mitglieder",
+            "subtitle": "Organisation",
+            "description": "Entdecken Sie die Unternehmen, Fachleute und Organisationen, die unser Netzwerk bilden."
+        },
+        "memberList": {
+            "searchBar": {
+                "placeholder": "Nach Name, Stadt (z. B. Zürich, Lugano) oder Stichwort suchen...",
+                "filterBy": "Filtern nach",
+                "all": "Alle",
+                "brands": "Marken",
+                "laboratories": "Labore",
+                "professionals": "Fachleute",
+                "retailers": "Einzelhändler",
+                "partners": "Partner",
+                "found": "Gefunden",
+                "certifiedMembers": "Zertifizierte Mitglieder",
+                "noMembersFound": "Für die durchgeführte Suche wurden keine Mitglieder gefunden",
+                "filtersReset": "Filter zurücksetzen"
+            },
+            "memberCard": {}
+        },
+        "ctaBanner": {
+            "title": "Sind Sie Teil der Hautpflegebranche?",
+            "subtitle": "Treten Sie der SNSA bei und werden Sie Teil eines professionellen Netzwerks, das sich der Förderung der Naturkosmetik widmet.",
+            "buttonText": "Mitglied werden"
+        }
+    },
+    "membership": {
+        "pageHeader": {
+            "title": "Warum Mitglied werden?",
+            "subtitle": "Organisation",
+            "description": "Eine Mitgliedschaft bietet die Möglichkeit, an SNSA-Aktivitäten teilzunehmen, berufliche Kontakte zu knüpfen, Zugang zu exklusiven Initiativen zu erhalten und zur Entwicklung des Naturkosmetiksektors beizutragen."
+        },
+        "membershipTypesCards": {
+            "ordinary": {
+                "title": "Ordentliches Mitglied",
+                "subtitle": "Ordentlich",
+                "description": "Für Einzelpersonen, die aktiv am Verband teilnehmen und diesen unterstützen möchten.",
+                "price": "CHF 450/Jahr"
+            },
+            "organizations": {
+                "title": "Fördermitglied",
+                "subtitle": "Organisationen",
+                "description": "Für Unternehmen, Hautpflegemarken, Kosmetikinstitute, Distributoren, Einzelhändler, Verbände und andere Organisationen, die die Mission der SNSA unterstützen.",
+                "price": "CHF 190/Jahr"
+            },
+            "byRecognition": {
+                "title": "Ehrenmitglied",
+                "subtitle": "Durch Anerkennung",
+                "description": "Für Experten, Fachleute sowie andere Einzelpersonen oder Organisationen, die für ihren Beitrag zur Mission des Verbandes anerkannt werden.",
+                "price": "CHF 120/Jahr"
+            }
+        },
+        "ctaBanner": {
+            "title": "Mitgliedsantrag",
+            "subtitle": "Treten Sie unserem Netzwerk bei und werden Sie Teil der SNSA-Community.",
+            "buttonText": "Jetzt beitreten"
+        }
+    },
+    "aboutAndMore": {
+        "pageHeader": {
+            "title": "Wissenschaft, Tradition & Transparenz",
+            "subtitle": "Naturkosmetik weiterentwickeln",
+            "description": "Indem wir das Erbe natürlicher Traditionen mit zeitgenössischer Forschung und Innovation verbinden, möchten wir eine glaubwürdigere, zukunftsorientierte Vision der Hautpflege gestalten, die auf Qualität, Wissen und Wohlbefinden basiert."
+        },
+        "ourValues": {
+            "title": "Unsere Werte",
+            "subtitle": "Grundprinzipien",
+            "listItem": {
+                "item1": {
+                    "title": "Qualität",
+                    "description": "Erhöhung der Standards in der gesamten Naturkosmetik."
+                },
+                "item2": {
+                    "title": "Wissenschaftliche Integrität",
+                    "description": "Förderung von evidenzbasiertem Wissen und unabhängiger Fachkompetenz."
+                },
+                "item3": {
+                    "title": "Transparenz",
+                    "description": "Förderung einer klaren und verantwortungsvollen Kommunikation."
+                },
+                "item4": {
+                    "title": "Nachhaltigkeit",
+                    "description": "Unterstützung durchdachter Entscheidungen entlang der gesamten Wertschöpfungskette."
+                },
+                "item5": {
+                    "title": "Zusammenarbeit",
+                    "description": "Schaffung von Verbindungen zwischen Wissenschaft, Wirtschaft und Industrie."
+                },
+                "item6": {
+                    "title": "Innovation & Tradition",
+                    "description": "Anerkennung sowohl des wissenschaftlichen Fortschritts als auch des Wertes bewährten Wissens über natürliche Hautpflege."
+                }
+            }
+        },
+        "governance": {
+            "title": "Unsere Organisation",
+            "subtitle": "Governance",
+            "description": "Die SNSA wird von einer engagierten Führung und unabhängigen Fachleuten geleitet, um wissenschaftliche Strenge, Transparenz und hohe Standards bei allen Verbandsinitiativen zu gewährleisten.",
+            "buttonText": "Komitees kennenlernen",
+            "commetees": {
+                "card1": {
+                    "title": "Vorstand",
+                    "subtitle": "Strategische Führung",
+                    "description": "Verantwortlich für die strategische Ausrichtung und die Gesamtleitung der SNSA."
+                },
+                "card2": {
+                    "title": "Wissenschaftliches Komitee",
+                    "subtitle": "Unabhängige Fachkompetenz",
+                    "description": "Unabhängige Experten, die wissenschaftliche und technische Aktivitäten sowie das Bewertungsverfahren für das SNSA-Qualitätszeichen unterstützen."
+                }
+            }
+        }
+    },
+    "contacts": {
+        "pageHeader": {
+            "title": "Kontakte & Anfragen",
+            "subtitle": "Kontaktieren Sie uns",
+            "description": "Wir stehen Ihnen gerne für Informationen zu Mitgliedschaft, Qualitätszeichen, Inkubatorprogramm und strategischen Partnerschaften zur Verfügung."
+        },
+        "form": {
+            "title": "Wie können wir Ihnen helfen?",
+            "firstName": "Vorname",
+            "lastName": "Nachname",
+            "company": "Unternehmen / Organisation",
+            "email": "E-Mail",
+            "phone": "Telefon",
+            "subject": "Betreff",
+            "privacyDesc1": "Ich habe die",
+            "privacyPolicy": " Datenschutzerklärung ",
+            "privacyDesc2": "gelesen und bin mit der Verarbeitung meiner personenbezogenen Daten einverstanden.",
+            "buttonText": "Nachricht senden",
+            "successMessage": {
+                "title": "Nachricht erfolgreich gesendet!",
+                "description": "Vielen Dank für Ihre Kontaktaufnahme. Ein Mitglied des SNSA-Teams wird sich in Kürze bei Ihnen melden.",
+                "buttonText": "Weitere Nachricht senden"
+            }
+        }
+    },
+    "privacy": {
+        "title": "Datenschutzerklärung und rechtliche Hinweise",
+        "lastUpdate": "Letzte Aktualisierung: ",
+        "description": "Diese Datenschutzerklärung beschreibt, wie diese Website personenbezogene Daten der Nutzer gemäss dem Schweizer Bundesgesetz über den Datenschutz (DSG) und, soweit anwendbar, der Datenschutz-Grundverordnung (DSGVO) der Europäischen Union erhebt, verwendet und schützt.",
+        "sections": {
+            "dataController": {
+                "title": "Verantwortlicher",
+                "desc": "Der für die Verarbeitung personenbezogener Daten Verantwortliche ist:",
+                "list": {
+                    "list1": "Name / Organisation:",
+                    "list2": "Adresse:",
+                    "list3": "E-Mail-Kontakt:"
+                }
+            },
+            "dataTypes": {
+                "title": "Arten der erhobenen Daten und Zwecke der Verarbeitung",
+                "points": {
+                    "pointA": {
+                        "title": "Kontaktformular",
+                        "desc": "Wenn Nutzer das auf der Website verfügbare Kontaktformular absenden, erheben wir folgende Daten:",
+                        "list": {
+                            "list1": "Vor- und Nachname",
+                            "list2": "E-Mail-Adresse",
+                            "list3": "Telefonnummer",
+                            "list4": "Unternehmen / Organisation",
+                            "list5": "Betreff und Inhalt der Nachricht",
+                            "list6": "Datenschutzeinwilligung: Elektronische Aufzeichnung der Zustimmung des Nutzers zur Datenschutzerklärung zum Zeitpunkt der Übermittlung."
+                        },
+                        "desc2": "Zweck: Die Daten werden ausschliesslich erhoben, um auf Informations- oder Supportanfragen der Nutzer zu antworten. Rechtsgrundlage: Die Verarbeitung beruht auf der ausdrücklichen Einwilligung des Nutzers zum Zeitpunkt des Absendens des Formulars sowie auf der Durchführung vorvertraglicher Massnahmen."
+                    },
+                    "pointB": {
+                        "title": "Mitgliederverwaltung",
+                        "desc": "Für im Verzeichnis aufgeführte Mitglieder und Organisationen:",
+                        "list": {
+                            "list1": "Personenbezogene und beschreibende Informationen über die Organisation, Website, Standort sowie über das Administrations-Dashboard hochgeladene Logos/Bilder."
+                        }
+                    }
+                }
+            },
+            "processing": {
+                "title": "Verarbeitungsmethoden und Speicherort (Infrastruktur und Sicherheit)",
+                "desc": "Die Daten der Nutzer werden unter Anwendung technischer und organisatorischer Sicherheitsmassnahmen verarbeitet, die darauf ausgelegt sind, unbefugten Zugriff, Offenlegung, Veränderung oder Zerstörung von Daten zu verhindern.",
+                "list": {
+                    "list1": "Datenbank (Neon.tech / PostgreSQL): Über die Formulare der Website erhobene Daten werden in einer sicheren Cloud-Datenbank auf Basis von PostgreSQL gespeichert.",
+                    "list2": "Hosting und Bereitstellung (Netlify): Die Website wird auf leistungsstarken Cloud-Plattformen gehostet, die eine verschlüsselte Datenübertragung mittels HTTPS-Protokoll gewährleisten.",
+                    "list3": "Medienspeicherung (Uploadthing): Hochgeladene Bilder und Logos werden auf sicheren externen Cloud-Speicherdiensten gespeichert, die im Einklang mit den geltenden Datenschutzvorschriften betrieben werden."
+                }
+            },
+            "dataRetention": {
+                "title": "Datenspeicherung",
+                "desc": "Über das Kontaktformular übermittelte personenbezogene Daten werden nur so lange aufbewahrt, wie es für die Bearbeitung der Anfrage des Nutzers unbedingt erforderlich ist, und in jedem Fall nicht länger als [z. B. 12 Monate], sofern keine gesetzlichen oder buchhalterischen Aufbewahrungspflichten eine längere Speicherdauer vorschreiben."
+            },
+            "sharingData": {
+                "title": "Weitergabe von Daten an Dritte",
+                "desc": "Personenbezogene Daten werden nicht verkauft, übertragen oder anderweitig an Dritte vermarktet. Sie dürfen nur von vertrauenswürdigen technischen Dienstleistern (z. B. Hosting- und Datenbankanbietern) verarbeitet werden, die als Auftragsverarbeiter tätig und an Vertraulichkeitsvereinbarungen gebunden sind."
+            },
+            "userRights": {
+                "title": "Rechte der Nutzer (DSG / DSGVO)",
+                "desc": "Gemäss den geltenden Vorschriften haben Nutzer das Recht: ",
+                "list": {
+                    "list1": "Eine Bestätigung darüber zu verlangen, ob sie betreffende personenbezogene Daten verarbeitet werden, sowie Auskunft über deren Inhalt und Herkunft zu erhalten.",
+                    "list2": "Die Aktualisierung, Berichtigung oder gegebenenfalls Vervollständigung ihrer personenbezogenen Daten zu verlangen.",
+                    "list3": "Die Löschung, Anonymisierung oder Sperrung von Daten zu verlangen, die unter Verstoss gegen das Gesetz verarbeitet wurden.",
+                    "list4": "Der Verarbeitung ihrer personenbezogenen Daten aus berechtigten Gründen ganz oder teilweise zu widersprechen.",
+                    "list5": "Ihre Einwilligung jederzeit zu widerrufen (ohne dass die Rechtmässigkeit der aufgrund der Einwilligung bis zum Widerruf erfolgten Verarbeitung berührt wird)."
+                },
+                "desc2": "Zur Ausübung dieser Rechte können Nutzer eine schriftliche Anfrage an die E-Mail-Adresse des Verantwortlichen richten: [E-Mail einfügen]."
+            },
+            "changes": {
+                "title": "Änderungen dieser Datenschutzerklärung",
+                "desc": "Der Verantwortliche behält sich das Recht vor, diese Datenschutzerklärung jederzeit durch Veröffentlichung der aktualisierten Version auf dieser Seite zu ändern. Nutzern wird empfohlen, diese Seite regelmässig zu überprüfen."
+            }
+        }
+    }
+}

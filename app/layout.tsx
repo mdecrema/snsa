@@ -53,6 +53,7 @@ export const metadata: Metadata = {
     languages: {
       'en': 'https://swissnaturalskincare.ch',
       'it': 'https://swissnaturalskincare.ch/it',
+      'de': 'https://swissnaturalskincare.ch/de',
     },
   },
 };

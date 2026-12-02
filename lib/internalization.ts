@@ -8,6 +8,7 @@ export type Dictionary = typeof dictionaryIt;
 const dictionaries = {
   it: () => import('../public/i18n/it.json').then((module) => module.default),
   en: () => import('../public/i18n/en.json').then((module) => module.default),
+  de: () => import('../public/i18n/de.json').then((module) => module.default),
 };
 
 export type Locale = keyof typeof dictionaries;
