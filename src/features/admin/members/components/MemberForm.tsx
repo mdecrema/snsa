@@ -1,7 +1,20 @@
 'use client';
 
 import { useState } from 'react';
-import { Building2, MapPin, Globe, Calendar, Image as ImageIcon, Save, Loader2, CheckCircle, AlertCircle, Eye, Tag } from 'lucide-react';
+import {
+  Building2,
+  MapPin,
+  Globe,
+  Calendar,
+  Save,
+  Loader2,
+  CheckCircle,
+  AlertCircle,
+  Eye,
+  Tag,
+  Briefcase,
+  AlignLeft,
+} from 'lucide-react';
 import { createMemberAction, updateMemberAction } from '../actions/memberActions';
 import Image from 'next/image';
 import { UploadButton } from '@/lib/utils';
@@ -14,6 +27,8 @@ export interface CategoryOption {
 export interface MemberData {
   id?: number;
   name: string;
+  title?: string | null;
+  subtitle?: string | null;
   location: string;
   description: string;
   website: string;
@@ -35,8 +50,6 @@ export default function MemberForm({
   const isEditing = Boolean(member?.id);
   const [isLoading, setIsLoading] = useState(false);
   const [feedback, setFeedback] = useState<{ type: 'success' | 'error'; text: string } | null>(null);
-
-  // Stato locale per gestire l'URL dell'immagine caricata
   const [imageUrl, setimageUrl] = useState<string>(member?.imageUrl ?? '');
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -45,13 +58,12 @@ export default function MemberForm({
     setFeedback(null);
 
     const formData = new FormData(e.currentTarget);
-    
-    // Assicuriamoci che l'URL dell'immagine aggiornato tramite Uploadthing sia inserito nei dati del form
     formData.set('imageUrl', imageUrl);
 
-    const result = isEditing && member?.id
-      ? await updateMemberAction(member.id, formData)
-      : await createMemberAction(formData);
+    const result =
+      isEditing && member?.id
+        ? await updateMemberAction(member.id, formData)
+        : await createMemberAction(formData);
 
     setIsLoading(false);
 
@@ -77,7 +89,9 @@ export default function MemberForm({
           {isEditing ? `Edit Member: ${member?.name}` : 'Add New Member'}
         </h2>
         <p className="text-xs text-gray-500 mt-1">
-          {isEditing ? 'Update member directory listing and classification.' : 'Register a new organisation or member into the network.'}
+          {isEditing
+            ? 'Update member directory listing and classification.'
+            : 'Register a new organisation or member into the network.'}
         </p>
       </div>
 
@@ -114,6 +128,41 @@ export default function MemberForm({
               placeholder="e.g. Acme Corp"
               className="w-full pl-10 pr-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#445238] outline-none transition-all"
             />
+          </div>
+        </div>
+
+        {/* Title & Subtitle Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">
+              Title
+            </label>
+            <div className="relative flex items-center">
+              <Briefcase className="absolute left-3.5 text-gray-400 pointer-events-none" size={18} />
+              <input
+                name="title"
+                type="text"
+                defaultValue={member?.title ?? ''}
+                placeholder="e.g. Certified Formulation Lab"
+                className="w-full pl-10 pr-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#445238] outline-none transition-all"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">
+              Subtitle
+            </label>
+            <div className="relative flex items-center">
+              <AlignLeft className="absolute left-3.5 text-gray-400 pointer-events-none" size={18} />
+              <input
+                name="subtitle"
+                type="text"
+                defaultValue={member?.subtitle ?? ''}
+                placeholder="e.g. Botanical Research & R&D"
+                className="w-full pl-10 pr-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#445238] outline-none transition-all"
+              />
+            </div>
           </div>
         </div>
 
@@ -202,7 +251,7 @@ export default function MemberForm({
           <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">
             Member Logo / Image
           </label>
-          
+
           {imageUrl ? (
             <div className="flex items-center gap-4 p-3 bg-gray-50 rounded-xl border border-gray-200">
               <div className="relative w-16 h-16 rounded-lg overflow-hidden border bg-white shrink-0">
@@ -234,7 +283,6 @@ export default function MemberForm({
               />
             </div>
           )}
-          {/* Input nascosto per mantenere la compatibilità con il FormData inviato alla Server Action */}
           <input type="hidden" name="imageUrl" value={imageUrl} />
         </div>
 

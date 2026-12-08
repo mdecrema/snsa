@@ -17,6 +17,8 @@ function getFormField(formData: FormData, key: string): string {
 
 export async function createMemberAction(formData: FormData) {
   const name = getFormField(formData, 'name');
+  const title = getFormField(formData, 'title');
+  const subtitle = getFormField(formData, 'subtitle');
   const location = getFormField(formData, 'location');
   const description = getFormField(formData, 'description');
   const website = getFormField(formData, 'website');
@@ -33,6 +35,8 @@ export async function createMemberAction(formData: FormData) {
     await db.member.create({
       data: {
         name,
+        title,
+        subtitle,
         location,
         description,
         website,
@@ -53,6 +57,8 @@ export async function createMemberAction(formData: FormData) {
 
 export async function updateMemberAction(id: number, formData: FormData) {
   const name = getFormField(formData, 'name');
+  const title = getFormField(formData, 'title');
+  const subtitle = getFormField(formData, 'subtitle');
   const location = getFormField(formData, 'location');
   const description = getFormField(formData, 'description');
   const website = getFormField(formData, 'website');
@@ -70,6 +76,8 @@ export async function updateMemberAction(id: number, formData: FormData) {
       where: { id },
       data: {
         name,
+        title,
+        subtitle,
         location,
         description,
         website,
