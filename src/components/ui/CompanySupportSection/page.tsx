@@ -403,7 +403,7 @@ function GlassMosaicCard({ item, index, spanClass, Icon }: any) {
           <ArrowUpRight className="w-5 h-5 text-white transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
         </div>
 
-        <p className="text-xs font-inter leading-relaxed tracking-widest text-white/65 line-clamp-2">
+        <p className="text-xs font-inter leading-relaxed tracking-widest text-white line-clamp-2">
           {item.description}
         </p>
       </div>

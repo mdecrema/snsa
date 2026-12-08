@@ -10,7 +10,7 @@ export default async function Membership() {
   return (
     <>
     <MembershipClientDirectory dict={dict.membership} />
-    <GuestRegisterForm />
+    {/* <GuestRegisterForm /> */}
     </>
   );
 }

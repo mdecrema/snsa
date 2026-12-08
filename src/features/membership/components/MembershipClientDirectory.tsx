@@ -220,7 +220,7 @@ export default function MembershipClientDirectory({
         title={dict.ctaBanner.title}
         subtitle={dict.ctaBanner.subtitle}
         buttonText={dict.ctaBanner.buttonText}
-        buttonHref="/membership"
+        buttonHref="/contacts"
         bgColor="second"
       />
     </div>
