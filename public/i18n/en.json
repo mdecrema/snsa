@@ -404,6 +404,17 @@
                     "description": "Independent experts supporting scientific and technical activities and the SNSA Quality Mark assessment process."
                 }
             }
+        },
+        "statutesContent": {
+            "subtitle": "Legal Framework",
+            "title": "Statutes of the Association",
+            "description": "SNSA operates as association governed by Swiss law. Our statutes define the association's purpose, membership structure, governance bodies, and operational principles.",
+            "cardSubtitle": "Official Document • PDF",
+            "cardTitle": "SNSA Articles of Association",
+            "cardDescription": "Consult or download the full text of the Swiss Natural Skincare Association statutes.",
+            "viewButtonText": "Consult PDF",
+            "downloadButtonText": "Download",
+            "fileUrl": "/documents/snsa-statutes.pdf"
         }
     },
     "contacts": {

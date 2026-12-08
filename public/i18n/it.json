@@ -384,6 +384,17 @@
                     "description": "Esperti indipendenti a supporto delle attività scientifiche e tecniche e del processo di valutazione per il Marchio di Qualità SNSA."
                 }
             }
+        },
+        "statutesContent": {
+            "subtitle": "Quadro Giuridico",
+            "title": "Statuto dell'associazione",
+            "description": "SNSA opera come associazione disciplinata dal diritto svizzero. Il nostro statuto definisce lo scopo dell'associazione, la struttura dei membri, gli organi di governo e i principi operativi.",
+            "cardSubtitle": "Documento ufficiale • PDF",
+            "cardTitle": "Statuto della SNSA",
+            "cardDescription": "Consulta o scarica il testo completo dello statuto della Swiss Natural Skincare Association.",
+            "viewButtonText": "Consulta il PDF",
+            "downloadButtonText": "Scarica",
+            "fileUrl": "/documents/snsa-statutes.pdf"
         }
     },
      "contacts": {

@@ -402,6 +402,17 @@
                     "description": "Unabhängige Experten, die wissenschaftliche und technische Aktivitäten sowie das Bewertungsverfahren für das SNSA-Qualitätszeichen unterstützen."
                 }
             }
+        },
+        "statutesContent": {
+            "subtitle": "Rechtlicher Rahmen",
+            "title": "Satzung des Vereins",
+            "description": "SNSA ist ein nach Schweizer Recht organisierter Verein. Unsere Statuten legen den Vereinszweck, die Mitgliederstruktur, die Führungsorgane sowie die Grundsätze der Vereinstätigkeit fest.",
+            "cardSubtitle": "Offizielles Dokument • PDF",
+            "cardTitle": "Satzung der SNSA",
+            "cardDescription": "Lesen oder laden Sie den vollständigen Text der Statuten der Swiss Natural Skincare Association herunter.",
+            "viewButtonText": "PDF hinzuziehen",
+            "downloadButtonText": "Herunterladen",
+            "fileUrl": "/documents/snsa-statutes.pdf"
         }
     },
     "contacts": {

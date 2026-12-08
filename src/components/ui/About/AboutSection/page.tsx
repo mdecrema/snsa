@@ -8,7 +8,10 @@ import {
   Eye,            // per Transparency
   Leaf,           // per Sustainability
   Users,          // per Collaboration
-  Sparkles        // per Innovation & Tradition
+  Sparkles,        // per Innovation & Tradition
+  FileText,
+  ExternalLink,
+  Download
 } from 'lucide-react';
 
 export interface Values {
@@ -71,6 +74,17 @@ interface AboutSectionDict {
         description: string
       },
     }
+  },
+  statutesContent: {
+    title: string,
+    subtitle: string,
+    description: string,
+    cardSubtitle: string,
+    cardTitle: string,
+    cardDescription: string,
+    fileUrl: string,
+    viewButtonText: string,
+    downloadButtonText: string
   }
 }
 
@@ -274,6 +288,73 @@ export default function AboutSection({dict}: Props) {
 
   </div>
 </section>
+
+{/* SECTION: ASSOCIATION STATUTES */}
+      <section className="max-w-6xl mx-auto py-20 px-4 sm:px-6 border-t border-gray-200">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          {/* Colonna Sinistra: Intestazione sezione */}
+          <div className="lg:col-span-5 space-y-6">
+            <div className="space-y-2">
+              <span className="font-montserrat text-xs font-bold uppercase tracking-widest text-second">
+                // {dict.statutesContent.subtitle}
+              </span>
+              <h2 className="text-3xl font-bold font-cormorant text-gray-900">
+                {dict.statutesContent.title}
+              </h2>
+            </div>
+
+            <p className="text-sm font-inter text-gray-600 leading-relaxed">
+              {dict.statutesContent.description}
+            </p>
+          </div>
+
+          {/* Colonna Destra: Card Documento PDF */}
+          <div className="lg:col-span-7">
+            <div className="bg-[#FBFBFB] border-y border-r border-gray-200 border-l-4 border-l-accent p-8 hover:bg-white hover:shadow-xs transition-all">
+              <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-6">
+                <div className="space-y-3">
+                  <div className="flex items-center gap-2 text-accent">
+                    <FileText className="w-4 h-4 stroke-[2]" />
+                    <span className="text-[10px] font-montserrat font-bold uppercase tracking-widest">
+                      {dict.statutesContent.cardSubtitle}
+                    </span>
+                  </div>
+
+                  <h3 className="text-2xl font-bold font-cormorant text-gray-900">
+                    {dict.statutesContent.cardTitle}
+                  </h3>
+
+                  <p className="text-sm font-inter text-gray-600 leading-relaxed">
+                    {dict.statutesContent.cardDescription}
+                  </p>
+                </div>
+              </div>
+
+              {/* Azioni PDF: Consulta online + Scarica */}
+              <div className="pt-6 mt-6 border-t border-gray-200/80 flex flex-wrap items-center gap-3">
+                <a
+                  href={dict.statutesContent.fileUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-accent text-white hover:bg-white hover:text-accent border border-accent px-6 py-3 text-xs font-montserrat tracking-widest transition-colors cursor-pointer"
+                >
+                  <span>{dict.statutesContent.viewButtonText}</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+
+                <a
+                  href={dict.statutesContent.fileUrl}
+                  download
+                  className="inline-flex items-center gap-2 bg-white text-accent hover:bg-accent hover:text-white border border-accent px-6 py-3 text-xs font-montserrat tracking-widest transition-colors cursor-pointer"
+                >
+                  <Download className="w-3.5 h-3.5" />
+                  <span>{dict.statutesContent.downloadButtonText}</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
     </div>
   );
