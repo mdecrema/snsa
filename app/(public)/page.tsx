@@ -45,57 +45,55 @@ export default async function Home() {
             <CommunityCards dict={dict.home.community_cards} />
         
               {/* Main Feature Cards Section */}
-              <section className="max-w-7xl mx-auto py-16 px-6 my-20">
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
-                  
-                  {/* Card 1: Logo & Text Header */}
-                  <FeatureCard
-                    title={dict.home.cards.card1.title}
-                    subtitle=""
-                    description={dict.home.cards.card1.description}
-                    buttonVisible={true}
-                    buttonFullWidth={true}
-                    buttonText={dict.home.cards.card1.buttonText}
-                    buttonHref="/qualityMark"
-                    shareable={false}
-                    customHeader={
-                      <div className="flex items-center gap-4 w-full">
-                        <div className="relative w-28 h-28 shrink-0">
-                          <Image
-                            src="/images/image_logo_1_edited.png"
-                            alt="Swiss Natural Logo"
-                            fill
-                            className="object-contain"
-                          />
-                        </div>
-                        <div className="font-bold text-lg text-[#445238] leading-tight">
-                          Swiss Natural <br /> Skincare Association
-                        </div>
-                      </div>
-                    }
-                  />
+<section className="max-w-7xl mx-auto md:py-20 sm:py-5 px-4 sm:px-6 lg:px-8 mb-10">
+  <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+    {/* Card 1: Logo & Text Header */}
+    <FeatureCard
+      title={dict.home.cards.card1.title}
+      subtitle=""
+      description={dict.home.cards.card1.description}
+      buttonVisible={true}
+      buttonFullWidth={true}
+      buttonText={dict.home.cards.card1.buttonText}
+      buttonHref="/qualityMark"
+      shareable={false}
+      customHeader={
+        <div className="flex items-center gap-4 w-full">
+          <div className="relative w-28 h-28 shrink-0">
+            <Image
+              src="/images/image_logo_1_edited.png"
+              alt="Swiss Natural Logo"
+              fill
+              className="object-contain"
+            />
+          </div>
+          <div className="font-bold text-lg text-[#445238] leading-tight">
+            Swiss Natural <br /> Skincare Association
+          </div>
+        </div>
+      }
+    />
+
+    {/* Card 2: Image Banner Header */}
+    <FeatureCard
+      title={dict.home.cards.card2.title}
+      description={dict.home.cards.card2.description}
+      buttonVisible={true}
+      buttonFullWidth={true}
+      buttonText={dict.home.cards.card2.buttonText}
+      buttonHref="/services"
+      imageSrc="/images/consulenza.webp"
+      shareable={false}
+    />
+
+    {/* Column 3: Quick Links List */}
+    <QuickLinksList title="See More" links={quickLinks} />
+  </div>
+</section>
         
-                  {/* Card 2: Image Banner Header */}
-                  <FeatureCard
-                    title={dict.home.cards.card2.title}
-                    description={dict.home.cards.card2.description}
-                    buttonVisible={true}
-                    buttonFullWidth={true}
-                    buttonText={dict.home.cards.card2.buttonText}
-                    buttonHref="/services"
-                    imageSrc="/images/consulenza.webp"
-                    shareable={false}
-                  />
-        
-                  {/* Column 3: Quick Links List */}
-                  <QuickLinksList title="See More" links={quickLinks} />
-        
-                  </div>
-              </section>
-        
-              <section className="my-20">
+              <section className="">
               {/* Section 2: Membership Callout Banner */}
-                <div className="w-full my-12">
+                <div className="w-full">
                   <MembershipBanner
                     title={dict.home.membershipBanner.title}
                     buttonText={dict.home.membershipBanner.buttonText}
@@ -105,7 +103,7 @@ export default async function Home() {
                 </div>
               </section>
 
-              <section className="my-20">
+              <section className="">
                 {/* Section 3: Featured Events List */}
                 <FeaturedEventsSection 
                   events={featuredEvents}
@@ -113,7 +111,7 @@ export default async function Home() {
                 />
               </section>
 
-              <section className="my-20">
+              <section className="">
                 {/* Section 4: Pillars Grid */}
                 <PillarsGridSection dict={dict.home.pillarsGridSection} />
               </section>

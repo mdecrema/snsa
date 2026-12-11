@@ -42,7 +42,7 @@ export function FeatureCard({
   imageSrc,
   customHeader,
   size = 'x1',
-  bgColor = 'lightgrey',
+  bgColor = 'lightaccent',
   titleColor = 'accent',
   shareable = true  
 }: FeatureCardProps) {

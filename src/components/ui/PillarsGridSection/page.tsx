@@ -53,8 +53,8 @@ export default function PillarsGridSection({ dict }: PillarsGridSectionProps) {
 
 
   return (
-    <section className="w-full bg-gradient-to-b from-accent via-accent/70  to-white py-16 sm:py-24 px-4">
-      <div className="max-w-5xl mx-auto space-y-12">
+    <section className="w-full bg-gradient-to-b from-accent via-accent/70 to-white py-16 sm:py-24 px-4 mb-20">
+      <div className="max-w-6xl mx-auto space-y-12">
         
         {/* 3x2 Checkerboard Grid Structure */}
         <div className="grid grid-cols-1 md:grid-cols-3 bg-white shadow-xl overflow-hidden">

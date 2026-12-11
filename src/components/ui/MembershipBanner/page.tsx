@@ -16,22 +16,9 @@ export function MembershipBanner({
   imageSrc = '/images/community_3.jpg',
 }: MembershipBannerProps) {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-12 overflow-hidden min-h-[258px] shadow-sm">
-      {/* Left Text Block (8 Columns) */}
-      <div className="md:col-span-8 bg-sixth p-8 md:px-10 md:py-12 flex flex-col justify-center items-start text-white">
-        <h2 className="text-2xl md:text-3xl font-bold leading-snug">
-          {title}
-        </h2>
-        <Link
-          href={buttonHref}
-          className="mt-5 inline-block px-5 py-2.5 border-2 border-white text-white text-sm hover:bg-white hover:text-sixth transition-colors tracking-widest font-montserrat"
-        >
-          {buttonText}
-        </Link>
-      </div>
-
-      {/* Right Image Block (4 Columns) */}
-      <div className="md:col-span-4 relative min-h-[200px] md:min-h-full w-full">
+    <div className="relative w-full bg-sixth overflow-hidden min-h-[258px] shadow-sm">
+      {/* Immagine a destra: full-bleed fino al bordo destro su desktop */}
+      <div className="relative h-56 w-full md:absolute md:inset-y-0 md:right-0 md:w-1/3 md:h-full">
         <Image
           src={imageSrc}
           alt={title}
@@ -39,6 +26,21 @@ export function MembershipBanner({
           className="object-cover"
           sizes="(max-width: 768px) 100vw, 33vw"
         />
+      </div>
+
+      {/* Contenitore allineato esattamente al margine delle 3 card (max-w-7xl) */}
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full md:w-2/3 py-10 md:py-14 md:pr-12 flex flex-col justify-center items-start text-white min-h-[258px]">
+          <h2 className="text-2xl md:text-3xl font-bold leading-snug">
+            {title}
+          </h2>
+          <Link
+            href={buttonHref}
+            className="mt-5 inline-block px-5 py-2.5 border-2 border-white text-white text-sm hover:bg-white hover:text-sixth transition-colors tracking-widest font-montserrat"
+          >
+            {buttonText}
+          </Link>
+        </div>
       </div>
     </div>
   );

@@ -146,7 +146,7 @@ export default function AboutSection({dict}: Props) {
           />
             
           {/* SECTION: OUR VALUES - EDITORIAL LIST */}
-          <section className="max-w-6xl mx-auto py-20 px-4 sm:px-6 border-t border-gray-200">
+          <section className="max-w-6xl mx-auto py-20 px-4 sm:px-6 border-t border-gray-200 bg-lightaccent">
             
   <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
     
@@ -181,45 +181,42 @@ export default function AboutSection({dict}: Props) {
     </div>
 
     {/* Colonna Destra (Listato Orizzontale) */}
-    <div className="lg:col-span-7 divide-y divide-gray-200 border-b border-gray-200">
-      {VALUES.map((value, idx) => {
-            const IconComponent = value.icon;
+<div className="lg:col-span-7 divide-y divide-gray-200 border-b border-gray-200">
+  {VALUES.map((value, idx) => {
+    const IconComponent = value.icon;
 
-            return (
-              <div 
-                key={idx} 
-                className="py-6 grid grid-cols-1 md:grid-cols-12 gap-4 items-center group hover:bg-gray-50/50 transition-colors px-2 -mx-2"
-              >
-                {/* 1. Spazio Icona / Numero (2 colonne su desktop) */}
-                <div className="md:col-span-1 flex items-center space-x-3">
-                  {/* Contenitore Icona Minimal */}
-                  <div className="flex items-center justify-center text-gray-900 group-hover:text-second transition-all duration-300">
-                    <IconComponent className="w-5 h-5 stroke-[2]" />
-                  </div>
-                  
-                  {/* Numero Discreto */}
-                  {/* <span className="font-mono text-xs text-gray-400 font-semibold md:hidden">
-                    {value.num}
-                  </span> */}
-                </div>
+    return (
+      <div
+        key={idx}
+        className="py-6 flex flex-col gap-2.5 md:grid md:grid-cols-12 md:gap-4 md:items-center group hover:bg-gray-50/50 transition-colors px-2 -mx-2"
+      >
+        {/* Riga superiore su mobile (Icona + Titolo) / Colonne 1-6 su desktop */}
+        <div className="flex items-center gap-3 md:contents">
+          {/* 1. Icona */}
+          <div className="md:col-span-1 flex items-center shrink-0">
+            <div className="flex items-center justify-center text-gray-900 group-hover:text-accent transition-all duration-300">
+              <IconComponent className="w-5 h-5 stroke-[2]" />
+            </div>
+          </div>
 
-                {/* 2. Titolo (4 colonne su desktop) */}
-                <div className="md:col-span-5">
-                  <h3 className="text-sm font-bold font-inter uppercase text-gray-900 group-hover:text-second transition-colors">
-                    {value.title}
-                  </h3>
-                </div>
+          {/* 2. Titolo */}
+          <div className="md:col-span-5">
+            <h3 className="text-sm font-bold font-inter uppercase text-gray-900 group-hover:text-accent transition-colors">
+              {value.title}
+            </h3>
+          </div>
+        </div>
 
-                {/* 3. Descrizione (6 colonne su desktop) */}
-                <div className="md:col-span-6">
-                  <p className="text-sm font-inter text-gray-600 leading-relaxed">
-                    {value.description}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
-    </div>
+        {/* 3. Descrizione (sotto su mobile, colonne 7-12 su desktop) */}
+        <div className="md:col-span-6">
+          <p className="text-sm font-inter text-gray-600 leading-relaxed">
+            {value.description}
+          </p>
+        </div>
+      </div>
+    );
+  })}
+</div>
 
   </div>
 

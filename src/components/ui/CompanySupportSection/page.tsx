@@ -356,7 +356,7 @@ function GlassMosaicCard({ item, index, spanClass, Icon }: any) {
       onMouseMove={handleMouseMove}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      className={`relative group rounded-xl hover:p-8 flex flex-col justify-between overflow-hidden shadow-xl transition-all duration-500 hover:shadow-2xl hover:-translate-y-1 ${spanClass}`}
+      className={`relative group rounded-xl flex flex-col justify-between overflow-hidden shadow-xl transition-all duration-500 hover:shadow-2xl hover:-translate-y-1 ${spanClass}`}
     >
       {/* 1. IMMAGINE DI SFONDO (Sempre a colori vivaci) */}
       {item.image && (
@@ -395,15 +395,15 @@ function GlassMosaicCard({ item, index, spanClass, Icon }: any) {
       </div> */}
 
       {/* 5. BOTTOM: SCHEDA DI TESTO IN VETRO SMERIGLIATO (Garantisce massima leggibilità) */}
-      <div className="relative z-20 mt-auto bg-second/85 p-5 rounded-xl shadow-lg group-hover:bg-second/85 transition-all duration-300">
+      <div className="relative z-20 mt-auto bg-lightaccent/85 p-5 rounded-xl shadow-lg group-hover:bg-lightaccent/85 transition-all duration-300">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="font-inter uppercase font-bold uppercase tracking-widest text-sm text-white/85">
+          <h3 className="font-inter uppercase font-bold uppercase tracking-widest text-sm text-accent">
             {item.title}
           </h3>
-          <ArrowUpRight className="w-5 h-5 text-white transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+          <ArrowUpRight className="w-5 h-5 text-accent transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
         </div>
 
-        <p className="text-xs font-inter leading-relaxed tracking-widest text-white line-clamp-2">
+        <p className="text-xs font-inter leading-relaxed tracking-widest text-accent line-clamp-2">
           {item.description}
         </p>
       </div>
